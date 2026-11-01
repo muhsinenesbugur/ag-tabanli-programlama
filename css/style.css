@@ -1,0 +1,75 @@
+header{
+font-family: Arial, Helvetica, sans-serif;
+display: flex;
+align-items: center;
+justify-content: space-between;
+background-color: rgb(62, 202, 27);
+
+}
+
+
+body{
+    background-color: rgb(163, 161, 161);
+    padding: 0px;
+    margin: 0px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+footer{
+
+    display: flex;
+    justify-content: space-between;
+    margin-top: auto;
+    background-color: rgb(84, 83, 83);
+    padding: 5px;
+
+}
+
+
+.kformu{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: bisque;
+    padding: 50px;
+    border-radius: 5%;
+    margin: 60px auto;
+
+}
+
+.anakutu {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px 20px; 
+    background-color: aliceblue;
+    border-radius: 10%;
+}
+
+.anakutu:hover{
+    background-color: rgb(195, 197, 199);
+}
+
+.mesaj{
+    position: fixed;
+    height: 50px;
+    right: 20px;
+    bottom: 70px;
+}
+
+.mesaj:hover{
+    scale: 1.1;
+}
+
+.iformu{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: blanchedalmond;
+    margin: 60px auto;
+    padding: 15px;
+    border-radius: 5%;
+}
