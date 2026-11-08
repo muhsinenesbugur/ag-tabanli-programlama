@@ -1,0 +1,115 @@
+header{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(10, 10, 9);
+    padding: 0 20px;
+}
+
+header a{
+    color: rgb(245, 242, 242);
+    text-decoration: none;
+}
+
+body{
+    background-color: rgb(255, 255, 255);
+    padding: 0px;
+    margin: 0px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+nav a{
+    color: black;
+    text-decoration: none;
+}
+
+main{
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    margin-top: auto;
+    background-color: rgb(84, 83, 83);
+    padding: 5px;
+}
+
+.kformu{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: bisque;
+    padding: 50px;
+    border-radius: 5%;
+    margin: 60px auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    border-spacing: 0 12px;
+}
+
+.kbutonu {
+    width: 220px;
+    height: 42px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(134, 72, 21);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.kbutonu:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    background:rgb(160, 90, 34);
+}
+
+.kbutonu:active {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.kformu td {
+    font-size: 16px;
+    color: #000000;
+    vertical-align: middle;
+    padding: 0 10px;
+}
+
+.kformu input:not(.kbutonu) {
+    width: 220px;
+    height: 36px;
+    box-sizing: border-box;
+    padding: 4px 10px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    background: #fff;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.kformu input:not(.kbutonu):focus {
+    border-color:rgb(134, 72, 21);
+    box-shadow: 0 0 0 3px rgba(232, 134, 58, 0.25);
+}
+
+.kformu img {
+    margin-bottom: 10px;
+}

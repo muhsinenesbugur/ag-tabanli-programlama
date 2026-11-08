@@ -1,0 +1,122 @@
+header{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(10, 10, 9);
+    padding: 0 20px;
+}
+
+header a{
+    color: rgb(245, 242, 242);
+    text-decoration: none;
+}
+
+body{
+    background-color: rgb(255, 255, 255);
+    padding: 0px;
+    margin: 0px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+nav a{
+    color: #ffffffff;
+    text-decoration: none;
+}
+
+main{
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    margin-top: auto;
+    background-color: rgb(84, 83, 83);
+    padding: 5px;
+}
+
+.iformu{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: blanchedalmond;
+    margin: 60px auto;
+    padding: 15px;
+    border-radius: 5%;
+    max-width: 400px;
+}
+
+
+.iformu input, .iformu textarea{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+
+.anakutu{
+    display: inline-block;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    padding: 10px 20px;
+    background-color: rgb(134, 72, 21);
+    color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.anakutu:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+    background-color: rgb(160, 90, 34);
+}
+
+.anakutu:active{
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+}
+
+.aramaformu{
+    display: flex;
+    gap: 8px;
+}
+
+.arabutonu{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(134, 72, 21);
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.arabutonu img{
+    width: 18px;
+    height: 18px;
+    filter: invert(1);
+}
+
+.arabutonu:hover{
+    background-color: rgb(160, 90, 34);
+    transform: translateY(-2px);
+}
