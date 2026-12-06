@@ -1,111 +1,83 @@
-header{
-    font-family: Arial, Helvetica, sans-serif;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    background-color: rgb(10, 10, 9);
-    padding: 0 20px;
+:root{
+    --koyu: #1f3a34;
+    --ana: #2f6f5e;
+    --ana-koyu: #24584a;
+    --vurgu: #f2a285;
+    --vurgu-koyu: #b4533a;
+    --zemin: #faf7f2;
+    --kart: #ffffff;
+    --cizgi: #e6dfd3;
+
+    --golge: 0 8px 24px rgba(31, 58, 52, 0.10);
+    --golge-hover: 0 14px 30px rgba(31, 58, 52, 0.18);
+
+    --yazi-tipi: 'Segoe UI', Arial, Helvetica, sans-serif;
+    --yazi: #24302d;
+    --acik-yazi: #f7f3ec;
 }
 
-header a{
-    color: rgb(245, 242, 242);
-    text-decoration: none;
+*, *::before, *::after{
+    box-sizing: border-box;
 }
 
 body{
-    background-color: rgb(255, 255, 255);
-    padding: 0px;
-    margin: 0px;
+    margin: 0;
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
-    min-height: 100vh;
+    font-family: var(--yazi-tipi);
+    background-color: var(--zemin);
+    color: var(--yazi);
+    line-height: 1.5;
 }
 
-nav{
-    display: flex;
-    justify-content: center;
-    gap: 10px;
-    margin-top: 20px;
-}
-
-nav a{
-    color: #fff;
-    text-decoration: none;
+button, input, textarea{
+    font-family: inherit;
 }
 
 main{
-    font-family: Arial, Helvetica, sans-serif;
     width: 100%;
     max-width: 900px;
     margin: 30px auto;
     padding: 0 20px;
-    box-sizing: border-box;
 }
 
-footer{
+main h2{
+    color: var(--koyu);
+    font-size: 1.6rem;
+    border-left: 5px solid var(--vurgu);
+    padding-left: 12px;
+}
+
+header{
     display: flex;
+    align-items: center;
     justify-content: space-between;
-    margin-top: auto;
-    background-color: rgb(84, 83, 83);
-    padding: 5px;
+    padding: 12px 24px;
+    background-color: var(--koyu);
 }
 
+header a{
+    color: var(--acik-yazi);
+    text-decoration: none;
+}
 
-.anakutu{
-    display: inline-block;
-    font-family: Arial, Helvetica, sans-serif;
+header h1{
+    margin: 0;
+    font-size: 1.4rem;
+}
+
+.kayitkisimi{
+    padding: 8px 18px;
+    border: 2px solid var(--vurgu);
+    border-radius: 999px;
     font-weight: 600;
-    padding: 10px 20px;
-    background-color: rgb(134, 72, 21);
-    color: #fff;
-    border-radius: 10px;
-    cursor: pointer;
-    transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+    transition: background-color 0.2s, color 0.2s;
 }
 
-.anakutu:hover{
-    transform: translateY(-3px);
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
-    background-color: rgb(160, 90, 34);
-}
-
-.anakutu:active{
-    transform: translateY(-1px);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
-}
-
-.mesaj{
-    position: fixed;
-    height: 50px;
-    right: 20px;
-    bottom: 70px;
-    cursor: pointer;
-    transition: scale 0.2s;
-}
-.mesaj:hover{
-    scale: 1.1;
-}
-
-.urunlistesi{
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-}
-
-.urunkarti{
-    height: 220px;
-    padding: 10px;
-    background-color: bisque;
-    border-radius: 15px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
-    transition: transform 0.2s, box-shadow 0.2s;
-    display: flex;
-    flex-direction: column;
-}
-
-.urunkarti:hover{
-    transform: translateY(-5px);
-    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.2);
+.kayitkisimi:hover{
+    background-color: var(--vurgu);
+    color: var(--koyu);
 }
 
 .aramaformu{
@@ -113,46 +85,139 @@ footer{
     gap: 8px;
 }
 
-.arabutonu{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 36px;
-    height: 36px;
-    padding: 0;
+.aramaformu input[type="search"]{
+    width: 260px;
+    height: 38px;
+    padding: 0 16px;
     border: none;
-    border-radius: 10px;
-    background-color: rgb(134, 72, 21);
+    border-radius: 999px;
+    outline: none;
+}
+
+.aramaformu input[type="search"]:focus{
+    box-shadow: 0 0 0 3px var(--vurgu);
+}
+
+.arabutonu{
+    height: 38px;
+    padding: 0 18px;
+    border: none;
+    border-radius: 999px;
+    background-color: var(--vurgu);
+    color: var(--koyu);
+    font-weight: 600;
     cursor: pointer;
-    transition: transform 0.2s, background-color 0.2s;
+    transition: transform 0.2s;
 }
 
 .arabutonu:hover{
-    background-color: rgb(160, 90, 34);
     transform: translateY(-2px);
 }
 
-.sepete-ekle{
+nav{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.anakutu{
+    background-color: var(--kart);
+    border: 1px solid var(--cizgi);
+    border-radius: 999px;
+    box-shadow: var(--golge);
+    transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.anakutu a{
+    display: block;
+    padding: 10px 24px;
+    color: var(--koyu);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.anakutu:hover{
+    background-color: var(--ana);
+    transform: translateY(-3px);
+    box-shadow: var(--golge-hover);
+}
+
+.anakutu:hover a{
+    color: var(--acik-yazi);
+}
+
+.mesaj{
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 56px;
+    height: 56px;
+    padding: 12px;
+    border-radius: 50%;
+    background-color: var(--vurgu);
+    box-shadow: var(--golge-hover);
+    transition: scale 0.2s;
+}
+
+.mesaj:hover{
+    scale: 1.1;
+}
+
+footer{
     margin-top: auto;
-    background-color: #8b4513;
-    color: white;
-    border: none;
-    border-radius: 10px;
-    padding: 10px;
-    font-weight: bold;
+    padding: 24px 24px 10px;
+    background-color: var(--koyu);
+    color: var(--acik-yazi);
+    font-size: 0.9rem;
+}
+
+.footer-icerik{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+footer h4{
+    margin: 0 0 10px;
+    color: var(--vurgu);
+}
+
+footer p{
+    margin: 4px 0;
+}
+
+.telif{
+    margin-top: 18px;
+    padding-top: 10px;
+    border-top: 1px solid var(--ana);
+    text-align: center;
+}
+
+footer a{
+    color: var(--acik-yazi);
+}
+
+footer a:hover{
+    color: var(--vurgu);
+}
+
+#yukari{
+    display: block;
+    margin: 8px auto 0;
+    padding: 6px 16px;
+    border: 1px solid var(--vurgu);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--vurgu);
     cursor: pointer;
 }
 
-.sepete-ekle:hover{
-    background-color: #a0522d;
-}
-
-.sepet-urun{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 10px;
-    margin-bottom: 8px;
-    background-color: bisque;
-    border-radius: 10px;
+#yukari:hover{
+    background-color: var(--vurgu);
+    color: var(--koyu);
 }

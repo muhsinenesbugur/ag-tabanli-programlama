@@ -1,0 +1,41 @@
+.sepet-urun{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+    background-color: var(--kart);
+    border: 1px solid var(--cizgi);
+    border-radius: 12px;
+    box-shadow: var(--golge);
+}
+
+.sepet-urun button{
+    padding: 8px 16px;
+    border: none;
+    border-radius: 12px;
+    background-color: var(--vurgu-koyu);
+    color: var(--acik-yazi);
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.sepet-urun button:hover{
+    transform: translateY(-2px);
+}
+
+.sepeti-temizle{
+    padding: 10px 18px;
+    border: none;
+    border-radius: 12px;
+    background-color: var(--koyu);
+    color: var(--acik-yazi);
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.sepeti-temizle:hover{
+    background-color: var(--vurgu-koyu);
+}

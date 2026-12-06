@@ -9,8 +9,8 @@
 <body>
     <header>
         <a href="../index.html"><h1>Ana Sayfa</h1></a>
-        <form>
-            <input type="search" placeholder="Ürün Ara..."><input type="button" value="Ara">
+        <form class="aramaformu">
+            <input type="search" placeholder="Ürün Ara..."><input type="button" value="Ara" class="arabutonu">
         </form>
         <a href="../kayit/kayit.html" class="kayitkisimi">Kayıt Ol</a>
     </header>
@@ -20,11 +20,39 @@
         <div class="anakutu"><a href="../sepet/sepet.html">Sepet</a></div>
         <div class="anakutu"><a href="../about/about.html">Hakkımızda</a></div>
     </nav>
+    <main>
+        <h2>Hakkımızda</h2>
+        <p>Sitemiz, günlük hayatta ihtiyaç duyduğun teknoloji aksesuarlarını tek adreste toplamak için kuruldu. Klavyeden kulaklığa, şarj aletinden laptop standına kadar farklı ürünleri sade ve kolay bir alışveriş deneyimiyle sunmayı amaçlıyoruz.</p>
+
+        <h3>Amacımız</h3>
+        <p>Aradığın ürünü hızlıca bulman, fiyatını net görmen ve sepetine zahmetsizce ekleyebilmen.</p>
+
+        <h3>Neler Sunuyoruz?</h3>
+        <ul>
+            <li>Bilgisayar aksesuarları</li>
+            <li>Ses ürünleri</li>
+            <li>Telefon aksesuarları</li>
+            <li>Depolama ürünleri</li>
+        </ul>
+
+        <p>Soru ve önerilerin için sağ alttaki iletişim butonundan bize ulaşabilirsin.</p>
+    </main>
 
     <a href="../iletisim/iletisim.html"><img src="../img/mesaj.png" alt="Bize Ulaşın" class="mesaj"></a>
-
     <footer>
-        <p>E-Posta:</p>
+        <div class="footer-icerik">
+            <div>
+                <p>Teknoloji aksesuarları tek adreste.</p>
+            </div>
+            <div>
+                <h4>İletişim</h4>
+                <p>E-Posta: <a href="mailto:bugurmuhsinenes2@gmail.com">bugurmuhsinenes2@gmail.com</a></p>
+                <p>Ankara, Türkiye</p>
+            </div>
+        </div>
+        <p class="telif">© 2026 Tüm hakları saklıdır.</p>
+        <button type="button" id="yukari">↑ Yukarı Çık</button>
     </footer>
+    <script src="../footer.js" defer></script>
 </body>
 </html>

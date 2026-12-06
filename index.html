@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ana Sayfa</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="index.css">
 </head>
 <body>
     <header>
@@ -22,14 +23,44 @@
     </nav>
 
     <main>
-        <h2>Hoş Geldiniz</h2>
-        <p>Ürünlerimize göz atabilirsiniz.</p>
+        <section class="karsilama">
+            <h2>Hoş Geldiniz</h2>
+            <p>Ürünlerimizi buradan göz atabilirsiniz.</p>
+            <a href="urunler/urunler.html">Alışverişe Başla</a>
+        </section>
+
+        <h2>Kategoriler</h2>
+        <section class="kategorikartlari">
+            <a href="urunler/urunler.html?kategori=bilgisayar"><img src="img/urun3.jpeg" alt="">Bilgisayar</a>
+            <a href="urunler/urunler.html?kategori=ses"><img src="img/urun4.jpeg" alt="">Ses</a>
+            <a href="urunler/urunler.html?kategori=telefon"><img src="img/urun7.jpeg" alt="">Telefon</a>
+            <a href="urunler/urunler.html?kategori=depolama"><img src="img/urun13.jpeg" alt="">Depolama</a>
+        </section>
+
+        <h2>Öne Çıkan Ürünler</h2>
+        <section class="onecikanlar">
+            <a href="urunler/urunler.html"><img src="img/urun3.jpeg" alt="">Mekanik Klavye<span>1200 ₺</span></a>
+            <a href="urunler/urunler.html"><img src="img/urun5.jpeg" alt="">Bluetooth Kulaklık<span>750 ₺</span></a>
+            <a href="urunler/urunler.html"><img src="img/urun16.jpeg" alt="">Akıllı Saat<span>1800 ₺</span></a>
+        </section>
     </main>
 
     <a href="iletisim/iletisim.html"><img src="img/mesaj.png" alt="Bize Ulaşın" class="mesaj"></a>
 
     <footer>
-        <p>E-Posta:</p>
+        <div class="footer-icerik">
+            <div>
+                <p>Teknoloji aksesuarları tek adreste.</p>
+            </div>
+            <div>
+                <h4>İletişim</h4>
+                <p>E-Posta: <a href="mailto:bugurmuhsinenes2@gmail.com">bugurmuhsinenes2@gmail.com</a></p>
+                <p>Ankara, Türkiye</p>
+            </div>
+        </div>
+        <p class="telif">© 2026 Tüm hakları saklıdır.</p>
+        <button type="button" id="yukari">↑ Yukarı Çık</button>
     </footer>
+    <script src="footer.js" defer></script>
 </body>
 </html>

@@ -5,12 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sepet</title>
     <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="sepet.css">
 </head>
 <body>
     <header>
         <a href="../index.html"><h1>Ana Sayfa</h1></a>
-        <form>
-            <input type="search" placeholder="Ürün Ara..."><input type="button" value="Ara">
+        <form class="aramaformu">
+            <input type="search" placeholder="Ürün Ara..."><input type="button" value="Ara" class="arabutonu">
         </form>
         <a href="../kayit/kayit.html" class="kayitkisimi">Kayıt Ol</a>
     </header>
@@ -31,8 +32,20 @@
     <a href="../iletisim/iletisim.html"><img src="../img/mesaj.png" alt="Bize Ulaşın" class="mesaj"></a>
 
     <footer>
-        <p>E-Posta:</p>
+        <div class="footer-icerik">
+            <div>
+                <p>Teknoloji aksesuarları tek adreste.</p>
+            </div>
+            <div>
+                <h4>İletişim</h4>
+                <p>E-Posta: <a href="mailto:bugurmuhsinenes2@gmail.com">bugurmuhsinenes2@gmail.com</a></p>
+                <p>Ankara, Türkiye</p>
+            </div>
+        </div>
+        <p class="telif">© 2026 Tüm hakları saklıdır.</p>
+        <button type="button" id="yukari">↑ Yukarı Çık</button>
     </footer>
     <script src="../sepet/sepet.js" defer></script>
+    <script src="../footer.js" defer></script>
 </body>
 </html>

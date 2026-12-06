@@ -1,0 +1,77 @@
+.karsilama{
+    padding: 50px 20px;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    background-color: var(--ana);
+    color: var(--acik-yazi);
+    text-align: center;
+}
+
+.karsilama h2{
+    margin: 0;
+    padding: 0;
+    border: none;
+    color: var(--acik-yazi);
+    font-size: 2rem;
+}
+
+.karsilama a{
+    display: inline-block;
+    padding: 10px 24px;
+    border-radius: 999px;
+    background-color: var(--vurgu);
+    color: var(--koyu);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.kategorikartlari,
+.onecikanlar{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.onecikanlar{
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.kategorikartlari a,
+.onecikanlar a{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 16px;
+    border: 1px solid var(--cizgi);
+    border-radius: 18px;
+    background-color: var(--kart);
+    box-shadow: var(--golge);
+    color: var(--koyu);
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.kategorikartlari a:hover,
+.onecikanlar a:hover{
+    transform: translateY(-5px);
+    box-shadow: var(--golge-hover);
+}
+
+.kategorikartlari img{
+    width: 100%;
+    height: 100px;
+    object-fit: contain;
+}
+
+.onecikanlar img{
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.onecikanlar span{
+    color: var(--vurgu-koyu);
+    font-size: 1.2rem;
+}

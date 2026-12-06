@@ -1,0 +1,79 @@
+.urunlistesi{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.urunkarti{
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    background-color: var(--kart);
+    border: 1px solid var(--cizgi);
+    border-radius: 18px;
+    box-shadow: var(--golge);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.urunkarti:hover{
+    transform: translateY(-5px);
+    box-shadow: var(--golge-hover);
+}
+
+.urunkarti h3{
+    margin: 0;
+    font-size: 1.05rem;
+}
+
+.urunkarti p{
+    color: var(--vurgu-koyu);
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.sepete-ekle{
+    margin-top: auto;
+    padding: 10px;
+    border: none;
+    border-radius: 12px;
+    background-color: var(--ana);
+    color: var(--acik-yazi);
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.sepete-ekle:hover{
+    background-color: var(--ana-koyu);
+}
+
+.urunresmi{
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 10px;
+    border-radius: 12px;
+}
+
+.kategoriler{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.kategori{
+    padding: 8px 18px;
+    border: 2px solid var(--ana);
+    border-radius: 999px;
+    background-color: transparent;
+    color: var(--ana);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.kategori:hover,
+.kategori.secili{
+    background-color: var(--ana);
+    color: var(--acik-yazi);
+}

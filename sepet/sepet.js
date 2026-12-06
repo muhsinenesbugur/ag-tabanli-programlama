@@ -24,13 +24,25 @@ function sepetliste(){
     });
 
     html+=`<h3>Toplam: ${toplam} ₺</h3>`;
+    html+=`<button class="sepeti-temizle" onclick="sepetitemizle()">Sepeti Temizle</button>`;
     liste.innerHTML=html;
 }
 
 function urunsil(index){
     const sepet=JSON.parse(localStorage.getItem("sepet")) || [];
-    sepet.splice(index, 1);
+
+    if (sepet[index].adet>1) {
+        sepet[index].adet--;
+    } else {
+        sepet.splice(index,1);
+    }
+
     localStorage.setItem("sepet",JSON.stringify(sepet));
+    sepetliste();
+}
+
+function sepetitemizle(){
+    localStorage.removeItem("sepet");
     sepetliste();
 }
 

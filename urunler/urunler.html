@@ -5,12 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ürünler</title>
     <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="urunler.css">
 </head>
 <body>
     <header>
         <a href="../index.html"><h1>Ana Sayfa</h1></a>
-        <form>
-            <input type="search" placeholder="Ürün Ara..."><input type="button" value="Ara">
+        <form class="aramaformu">
+            <input type="search" placeholder="Ürün Ara..."><input type="button" value="Ara" class="arabutonu">
         </form>
         <a href="../kayit/kayit.html" class="kayitkisimi">Kayıt Ol</a>
     </header>
@@ -23,47 +24,119 @@
 
     <main>
         <h2>Ürünler</h2>
+        <div class="kategoriler">
+            <button class="kategori secili" data-kategori="hepsi">Hepsi</button>
+            <button class="kategori" data-kategori="bilgisayar">Bilgisayar</button>
+            <button class="kategori" data-kategori="ses">Ses</button>
+            <button class="kategori" data-kategori="telefon">Telefon</button>
+            <button class="kategori" data-kategori="depolama">Depolama</button>
+        </div>
 
         <section class="urunlistesi">
             <div class="urunkarti">
-                <h3>Ürün 1</h3>
-                <p>100 ₺</p>
-                <button class="sepete-ekle" data-id="1" data-ad="Ürün 1" data-fiyat="100">Sepete Ekle</button>
-            </div>
-            <div class="urunkarti">
-                <h3>Ürün 2</h3>
-                <p>150 ₺</p>
-                <button class="sepete-ekle" data-id="2" data-ad="Ürün 2" data-fiyat="150">Sepete Ekle</button>
-            </div>
-            <div class="urunkarti">
-                <h3>Ürün 3</h3>
-                <p>400 ₺</p>
-                <button class="sepete-ekle" data-id="3" data-ad="Ürün 3" data-fiyat="400">Sepete Ekle</button>
-            </div>
-            <div class="urunkarti">
-                <h3>Ürün 4</h3>
-                <p>180 ₺</p>
-                <button class="sepete-ekle" data-id="4" data-ad="Ürün 4" data-fiyat="180">Sepete Ekle</button>
-            </div>
-            <div class="urunkarti">
-                <h3>Ürün 5</h3>
-                <p>260 ₺</p>
-                <button class="sepete-ekle" data-id="5" data-ad="Ürün 5" data-fiyat="260">Sepete Ekle</button>
-            </div>
-            <div class="urunkarti">
-                <h3>Ürün 6</h3>
-                <p>130 ₺</p>
-                <button class="sepete-ekle" data-id="6" data-ad="Ürün 6" data-fiyat="130">Sepete Ekle</button>
-            </div>
-            <div class="urunkarti">
-                <h3>Ürün 7</h3>
-                <p>220 ₺</p>
-                <button class="sepete-ekle" data-id="7" data-ad="Ürün 7" data-fiyat="220">Sepete Ekle</button>
-            </div>
-            <div class="urunkarti">
-                <h3>Ürün 8</h3>
+                <h3>Kablosuz Mouse</h3>
                 <p>350 ₺</p>
-                <button class="sepete-ekle" data-id="8" data-ad="Ürün 8" data-fiyat="350">Sepete Ekle</button>
+                <button class="sepete-ekle" data-id="1" data-ad="Kablosuz Mouse" data-fiyat="350">Sepete Ekle</button>
+            </div>
+            <div class="urunkarti">
+                <h3>Mouse Pad</h3>
+                <p>150 ₺</p>
+                <button class="sepete-ekle" data-id="2" data-ad="Mouse Pad" data-fiyat="150">Sepete Ekle</button>
+            </div>
+            <div class="urunkarti">
+                <h3>Mekanik Klavye</h3>
+                <p>1200 ₺</p>
+                <button class="sepete-ekle" data-id="3" data-ad="Mekanik Klavye" data-fiyat="1200">Sepete Ekle</button>
+            </div>
+            <div class="urunkarti">
+                <h3>Kulaklık</h3>
+                <p>900 ₺</p>
+                <button class="sepete-ekle" data-id="4" data-ad="Kulaklık" data-fiyat="900">Sepete Ekle</button>
+            </div>
+            <div class="urunkarti">
+                <h3>Bluetooth Kulaklık</h3>
+                <p>750 ₺</p>
+                <button class="sepete-ekle" data-id="5" data-ad="Bluetooth Kulaklık" data-fiyat="750">Sepete Ekle</button>
+            </div>
+            <div class="urunkarti">
+                <h3>Hoparlör</h3>
+                <p>600 ₺</p>
+                <button class="sepete-ekle" data-id="6" data-ad="Hoparlör" data-fiyat="600">Sepete Ekle</button>
+            </div>
+            <div class="urunkarti">
+                <h3>Powerbank</h3>
+                <p>550 ₺</p>
+                <button class="sepete-ekle" data-id="7" data-ad="Powerbank" data-fiyat="550">Sepete Ekle</button>
+            </div>
+            <div class="urunkarti">
+                <h3>Şarj Aleti</h3>
+                <p>300 ₺</p>
+                <button class="sepete-ekle" data-id="8" data-ad="Şarj Aleti" data-fiyat="300">Sepete Ekle</button>
+            </div>
+            <div class="urunkarti">
+                <h3>Type-C Kablo</h3>
+                <p>120 ₺</p>
+                <button class="sepete-ekle" data-id="9" data-ad="Type-C Kablo" data-fiyat="120">Sepete Ekle</button>
+            </div>
+            <div class="urunkarti">
+                <h3>HDMI Kablo</h3>
+                <p>140 ₺</p>
+                <button class="sepete-ekle" data-id="10" data-ad="HDMI Kablo" data-fiyat="140">Sepete Ekle</button>
+            </div>
+            <div class="urunkarti">
+                <h3>USB Bellek</h3>
+                <p>200 ₺</p>
+                <button class="sepete-ekle" data-id="11" data-ad="USB Bellek" data-fiyat="200">Sepete Ekle</button>
+            </div>
+            <div class="urunkarti">
+                <h3>Hafıza Kartı</h3>
+                <p>250 ₺</p>
+                <button class="sepete-ekle" data-id="12" data-ad="Hafıza Kartı" data-fiyat="250">Sepete Ekle</button>
+            </div>
+            <div class="urunkarti">
+                <h3>Harici Disk</h3>
+                <p>2200 ₺</p>
+                <button class="sepete-ekle" data-id="13" data-ad="Harici Disk" data-fiyat="2200">Sepete Ekle</button>
+            </div>
+            <div class="urunkarti">
+                <h3>Webcam</h3>
+                <p>800 ₺</p>
+                <button class="sepete-ekle" data-id="14" data-ad="Webcam" data-fiyat="800">Sepete Ekle</button>
+            </div>
+            <div class="urunkarti">
+                <h3>Mikrofon</h3>
+                <p>1100 ₺</p>
+                <button class="sepete-ekle" data-id="15" data-ad="Mikrofon" data-fiyat="1100">Sepete Ekle</button>
+            </div>
+            <div class="urunkarti">
+                <h3>Akıllı Saat</h3>
+                <p>1800 ₺</p>
+                <button class="sepete-ekle" data-id="16" data-ad="Akıllı Saat" data-fiyat="1800">Sepete Ekle</button>
+            </div>
+            <div class="urunkarti">
+                <h3>Telefon Tutucu</h3>
+                <p>180 ₺</p>
+                <button class="sepete-ekle" data-id="17" data-ad="Telefon Tutucu" data-fiyat="180">Sepete Ekle</button>
+            </div>
+            <div class="urunkarti">
+                <h3>Laptop Standı</h3>
+                <p>450 ₺</p>
+                <button class="sepete-ekle" data-id="18" data-ad="Laptop Standı" data-fiyat="450">Sepete Ekle</button>
+            </div>
+            <div class="urunkarti">
+                <h3>USB Çoklayıcı</h3>
+                <p>320 ₺</p>
+                <button class="sepete-ekle" data-id="19" data-ad="USB Çoklayıcı" data-fiyat="320">Sepete Ekle</button>
+            </div>
+            <div class="urunkarti">
+                <h3>Oyun Kolu</h3>
+                <p>950 ₺</p>
+                <button class="sepete-ekle" data-id="20" data-ad="Oyun Kolu" data-fiyat="950">Sepete Ekle</button>
+            </div>
+            <div class="urunkarti">
+                <h3>Laptop Soğutucu</h3>
+                <p>400 ₺</p>
+                <button class="sepete-ekle" data-id="21" data-ad="Laptop Soğutucu" data-fiyat="400">Sepete Ekle</button>
             </div>
         </section>
     </main>
@@ -71,8 +144,20 @@
     <a href="../iletisim/iletisim.html"><img src="../img/mesaj.png" alt="Bize Ulaşın" class="mesaj"></a>
 
     <footer>
-        <p>E-Posta:</p>
+        <div class="footer-icerik">
+            <div>
+                <p>Teknoloji aksesuarları tek adreste.</p>
+            </div>
+            <div>
+                <h4>İletişim</h4>
+                <p>E-Posta: <a href="mailto:bugurmuhsinenes2@gmail.com">bugurmuhsinenes2@gmail.com</a></p>
+                <p>Ankara, Türkiye</p>
+            </div>
+        </div>
+        <p class="telif">© 2026 Tüm hakları saklıdır.</p>
+        <button type="button" id="yukari">↑ Yukarı Çık</button>
     </footer>
     <script src="../urunler/urunler.js" defer></script>
+    <script src="../footer.js" defer></script>
 </body>
 </html>
