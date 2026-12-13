@@ -14,6 +14,26 @@
     --yazi-tipi: 'Segoe UI', Arial, Helvetica, sans-serif;
     --yazi: #24302d;
     --acik-yazi: #f7f3ec;
+    --baslik: #1f3a34;
+}
+
+[data-tema="koyu"]{
+    color-scheme: dark;
+    --koyu: #0e1b17;
+    --ana: #3a8a74;
+    --ana-koyu: #2f7260;
+    --vurgu: #f2a285;
+    --vurgu-koyu: #e07a5f;
+    --zemin: #15211d;
+    --kart: #1e2e29;
+    --cizgi: #33463f;
+    
+    --baslik: #e8e4dc;
+    --yazi: #e8e4dc;
+    --acik-yazi: #f7f3ec;
+
+    --golge: 0 8px 24px rgba(0, 0, 0, 0.35);
+    --golge-hover: 0 14px 30px rgba(0, 0, 0, 0.5);
 }
 
 *, *::before, *::after{
@@ -43,7 +63,7 @@ main{
 }
 
 main h2{
-    color: var(--koyu);
+    color: var(--baslik);
     font-size: 1.6rem;
     border-left: 5px solid var(--vurgu);
     padding-left: 12px;
@@ -133,7 +153,7 @@ nav{
 .anakutu a{
     display: block;
     padding: 10px 24px;
-    color: var(--koyu);
+    color: var(--baslik);
     font-weight: 600;
     text-decoration: none;
 }
@@ -220,4 +240,24 @@ footer a:hover{
 #yukari:hover{
     background-color: var(--vurgu);
     color: var(--koyu);
+}
+
+#temabutonu{
+    position: fixed;
+    left: 20px;
+    bottom: 20px;
+    width: 56px;
+    height: 56px;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--ana);
+    color: var(--acik-yazi);
+    font-size: 1.5rem;
+    cursor: pointer;
+    box-shadow: var(--golge-hover);
+    transition: scale 0.2s;
+}
+
+#temabutonu:hover{
+    scale: 1.1;
 }

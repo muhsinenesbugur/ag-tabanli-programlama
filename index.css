@@ -47,7 +47,7 @@
     border-radius: 18px;
     background-color: var(--kart);
     box-shadow: var(--golge);
-    color: var(--koyu);
+    color: var(--baslik);
     font-weight: 600;
     text-decoration: none;
     transition: transform 0.2s, box-shadow 0.2s;

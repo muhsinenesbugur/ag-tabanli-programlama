@@ -11,6 +11,26 @@ function sepeteekle(urun){
     localStorage.setItem("sepet",JSON.stringify(sepet));
 }
 
+function favorilerial(){
+    return JSON.parse(localStorage.getItem("favoriler")) || [];
+}
+
+function favoridemi(id){
+    return favorilerial().some(function(u){return u.id===id;});
+}
+
+function favoridegistir(urun){
+    let favoriler=favorilerial();
+
+    if (favoridemi(urun.id)){
+        favoriler=favoriler.filter(function(u){return u.id!==urun.id;});
+    } else {
+        favoriler.push(urun);
+    }
+
+    localStorage.setItem("favoriler",JSON.stringify(favoriler));
+}
+
 const butonlar=document.querySelectorAll(".sepete-ekle");
 
 butonlar.forEach(function(buton){
@@ -24,11 +44,27 @@ butonlar.forEach(function(buton){
         sepeteekle(urun);
     });
 
+    const kart=buton.closest(".urunkarti");
+
+    const kalp=document.createElement("button");
+    kalp.className="kalp";
+    kalp.textContent=favoridemi(urun.id) ? "♥" : "♡";
+
+    kalp.addEventListener("click",function(){
+        favoridegistir(urun);
+        kalp.textContent=favoridemi(urun.id) ? "♥" : "♡";
+    });
+
+    const satir=document.createElement("div");
+    satir.className="urunbaslik";
+    satir.append(kart.querySelector("h3"), kalp);
+    kart.prepend(satir);
+
     const resim=document.createElement("img");
     resim.className="urunresmi";
     resim.src="../img/urun"+urun.id+".jpeg";
     resim.alt=urun.ad;
-    buton.closest(".urunkarti").prepend(resim);
+    kart.prepend(resim);
 });
 
 const kategoriler={
