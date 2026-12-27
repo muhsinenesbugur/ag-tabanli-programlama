@@ -23,3 +23,18 @@ temabutonu.addEventListener("click",function(){
     const simdikoyu=document.documentElement.getAttribute("data-tema")==="koyu";
     temayiuygula(!simdikoyu);
 });
+
+const kullanici=JSON.parse(localStorage.getItem("kullanici"));
+const kayitlinki=document.querySelector(".kayitkisimi");
+
+if (kullanici && kayitlinki){
+    kayitlinki.textContent="Merhaba, "+kullanici.ad;
+
+    kayitlinki.addEventListener("click",function(olay){
+        if (confirm("Çıkış yapmak istiyor musun?")){
+            localStorage.removeItem("kullanici");
+        } else {
+            olay.preventDefault();
+        }
+    });
+}

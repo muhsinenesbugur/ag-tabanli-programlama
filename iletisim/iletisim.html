@@ -23,12 +23,14 @@
     </nav>
 
     <main>
-        <form class="iformu">
+        <form class="iformu" id="iletisimformu">
             <h2>Bize Ulaşın</h2>
-            <input type="text" placeholder="Adınız">
-            <input type="email" placeholder="E-posta">
-            <textarea rows="5" placeholder="Mesajınız"></textarea>
-            <input type="button" value="Gönder">
+            <input type="text" placeholder="Adınız" required>
+            <input type="email" placeholder="E-posta" required>
+            <textarea id="mesajkutusu" rows="5" maxlength="300" placeholder="Mesajınız" required></textarea>
+            <p class="sayac" id="sayac">0 / 300</p>
+            <input type="submit" value="Gönder">
+            <p class="basari" id="basari" hidden>Mesajınız alındı, teşekkürler!</p>
         </form>
     </main>
 
@@ -48,5 +50,6 @@
         <button type="button" id="yukari">↑ Yukarı Çık</button>
     </footer>
     <script src="../footer.js" defer></script>
+    <script src="iletisim.js" defer></script>
 </body>
 </html>

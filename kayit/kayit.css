@@ -4,6 +4,7 @@
     border-spacing: 0 12px;
     background-color: var(--kart);
     border: 1px solid var(--cizgi);
+    border-top: 8px solid var(--ana);
     border-radius: 20px;
     box-shadow: var(--golge);
 }
@@ -47,4 +48,81 @@
 .kbutonu:hover{
     background-color: var(--ana-koyu);
     transform: translateY(-3px);
+}
+
+.kformu input[type="checkbox"]{
+    width: auto;
+    height: auto;
+    padding: 0;
+    accent-color: var(--ana);
+}
+
+.kformu .misafir{
+    background-color: transparent;
+    border: 2px solid var(--ana);
+    color: var(--ana);
+}
+
+.kformu .misafir:hover{
+    background-color: var(--ana);
+    color: var(--acik-yazi);
+}
+
+.kformu h2{
+    margin: 0;
+    color: var(--baslik);
+}
+
+.kformu p{
+    margin: 4px 0 0;
+    font-size: 0.9rem;
+}
+
+.kformu td:first-child{
+    font-weight: 600;
+}
+
+.kformu img{
+    padding: 10px;
+    border-radius: 50%;
+    background-color: var(--vurgu);
+}
+
+@media (max-width: 700px){
+    .kformu,
+    .kformu tbody,
+    .kformu tr,
+    .kformu td{
+        display: block;
+    }
+
+    .kformu{
+        width: calc(100% - 32px);
+        max-width: 420px;
+        margin: 30px auto;
+        padding: 24px 16px;
+    }
+
+    .kformu tr{
+        margin-bottom: 12px;
+    }
+
+    .kformu td{
+        padding: 0;
+    }
+
+    .kformu td:first-child:not([colspan]):not(:empty){
+        margin-bottom: 4px;
+        padding: 0;
+        border: none;
+        background: none;
+    }
+
+    .kformu input:not(.kbutonu):not([type="checkbox"]){
+        width: 100%;
+    }
+
+    .kbutonu{
+        width: 100%;
+    }
 }

@@ -11,14 +11,20 @@
     <header>
         <a href="../index.html"><h1>Ana Sayfa</h1></a>
     </header>
-    <form>
+    <form id="kayitformu">
         <table class="kformu">
+            <tr>
+                <td colspan="2" align="center">
+                    <h2>Üye Ol</h2>
+                    <p>Alışverişe başlamak için hesabını oluştur.</p>
+                </td>
+            </tr>
             <tr>
                 <td colspan="2" align="center"><img src="../img/user.png"  alt="Profil" height="60"></td>
             </tr>
-            <tr>
+           <tr>
                 <td>Ad</td>
-                <td><input type="text"></td>
+                <td><input type="text" id="ad" required></td>
             </tr>
             <tr>
                 <td>Soyad</td>
@@ -30,25 +36,29 @@
             </tr>
             <tr>
                 <td>Şifre</td>
-                <td><input type="password"></td>
+                <td><input type="password" id="sifre"></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><label><input type="checkbox" id="goster"> Şifreyi göster</label></td>
             </tr>
             <tr>
                 <td>Doğum Tarihi</td>
                 <td><input type="date"></td>
             </tr>
-            <tr>
+           <tr>
                 <td>Telefon</td>
-                <td><input type="number"></td>
+                <td><input type="tel" id="telefon" maxlength="11" pattern="[0-9]{11}" placeholder="05xxxxxxxxx" title="Telefon 11 haneli olmalı, sadece rakam kullan (05xxxxxxxxx)" required></td>
             </tr>
             <tr>
                 <td>E-Posta</td>
-                <td><input type="email"></td>
+                <td><input type="email" id="eposta" required></td>
             </tr>
             <tr>
-                <td colspan="2" align="center"><input type="button" value="Kayıt Ol" class="kbutonu"></td>
+                <td colspan="2" align="center"><input type="submit" value="Kayıt Ol" class="kbutonu"></td>
             </tr>
             <tr>
-                <td colspan="2" align="center"><input type="button" value="Misafir Girişi" class="kbutonu"></td>
+                <td colspan="2" align="center"><input type="button" value="Misafir Girişi" class="kbutonu misafir" id="misafir"></td>
             </tr>
         </table>
     </form>
@@ -67,6 +77,7 @@
         <button type="button" id="yukari">↑ Yukarı Çık</button>
     </footer>
     <script src="../footer.js" defer></script>
+    <script src="kayit.js" defer></script>
     
 </body>
 </html>

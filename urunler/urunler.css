@@ -100,3 +100,30 @@
     transform: scale(1.2);
 }
 
+@media (max-width: 700px){
+    .urunlistesi{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .urunkarti{
+        padding: 12px;
+    }
+
+    .urunkarti h3{
+        font-size: 0.95rem;
+    }
+
+    .urunresmi{
+        height: 130px;
+    }
+
+    .kategoriler{
+        gap: 8px;
+    }
+
+    .kategori{
+        padding: 6px 14px;
+    }
+}
+

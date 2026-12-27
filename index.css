@@ -75,3 +75,21 @@
     color: var(--vurgu-koyu);
     font-size: 1.2rem;
 }
+
+@media (max-width: 700px){
+    .karsilama{
+        padding: 36px 16px;
+    }
+
+    .karsilama h2{
+        font-size: 1.6rem;
+    }
+
+    .kategorikartlari{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .onecikanlar{
+        grid-template-columns: 1fr;
+    }
+}
